@@ -1,0 +1,63 @@
+body {
+  header {
+    padding: .5rem;
+    img {
+      border-radius: 10rem;
+      width: 5rem;
+      height: auto;
+    }
+
+    nav {
+      background-color: var(--bg);
+      height: 100%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      translate: -100%;
+      position: fixed;
+      top: 0;
+      left: 0;
+      interactivity: inert;
+
+      @media (prefers-reduced-motion: no-preference) {
+        transition: 0.3s ease;
+      }
+
+      .menu-close {
+        align-self: flex-end;
+        padding: var(--spacing-m) var(--spacing-m) 0 0;
+      }
+
+      ul {
+        li {
+          list-style-type: none;
+
+          a {
+            display: flex;
+            text-decoration: none;
+            font-weight: bold;
+            padding: var(--spacing-m);
+
+            &:hover {
+              /* HOVER KOMT NOG */
+            }
+          }
+        }
+      }
+
+      &:target,
+      &.is-open {
+        translate: 0;
+        interactivity: auto;
+      }
+    }
+  }
+  main {
+    padding-inline: 1rem;
+    section {
+        :where(h1,h2,h3,h4,h5,h6) {
+            color: var(--text-primary);
+        }
+    }
+  }
+}

@@ -7,23 +7,38 @@
     <link rel="stylesheet" href="./bundle.css">
     <link rel="stylesheet" href="./styleguide.css">
     <script src="bundle.js" defer=""></script>
+    <script type="module" src="/js/main.js" defer=""></script>
   </head>
 
-<body>
+  <body>
     <header>
-      <a href="#">
+      <picture><source type="image/webp" srcset="/img/stGV_HJl_H-400.webp 400w"><img src="/img/stGV_HJl_H-400.jpeg" alt="Site logo" width="400" height="400"></picture>
+      <a class="menu-button" href="#menu" id="menuOpen">
         <svg width="20" height="20" viewBox="0 0 28 26" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M0 1.5H28M0 13.2805H28M0 24.5H28" stroke="black" stroke-width="3"></path>
         </svg>
       </a>
-      <picture><source type="image/webp" srcset="/img/8r65w007T3-400.webp 400w"><img src="/img/8r65w007T3-400.jpeg" alt="foto van Guts" width="400" height="400"></picture>
+
+      <nav class="menu" id="menu">
+        <a class="menu-close" id="menuClose" href="#">
+          <svg viewBox="0 0 32 32" width="32" height="32">
+            <title>Sluiten</title>
+            <path d="M31.708 25.708c-0-0-0-0-0-0l-9.708-9.708 9.708-9.708c0-0 0-0 0-0 0.105-0.105 0.18-0.227 0.229-0.357 0.133-0.356 0.057-0.771-0.229-1.057l-4.586-4.586c-0.286-0.286-0.702-0.361-1.057-0.229-0.13 0.048-0.252 0.124-0.357 0.228 0 0-0 0-0 0l-9.708 9.708-9.708-9.708c-0-0-0-0-0-0-0.105-0.104-0.227-0.18-0.357-0.228-0.356-0.133-0.771-0.057-1.057 0.229l-4.586 4.586c-0.286 0.286-0.361 0.702-0.229 1.057 0.049 0.13 0.124 0.252 0.229 0.357 0 0 0 0 0 0l9.708 9.708-9.708 9.708c-0 0-0 0-0 0-0.104 0.105-0.18 0.227-0.229 0.357-0.133 0.355-0.057 0.771 0.229 1.057l4.586 4.586c0.286 0.286 0.702 0.361 1.057 0.229 0.13-0.049 0.252-0.124 0.357-0.229 0-0 0-0 0-0l9.708-9.708 9.708 9.708c0 0 0 0 0 0 0.105 0.105 0.227 0.18 0.357 0.229 0.356 0.133 0.771 0.057 1.057-0.229l4.586-4.586c0.286-0.286 0.362-0.702 0.229-1.057-0.049-0.13-0.124-0.252-0.229-0.357z"></path>
+          </svg>
+        </a>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="/portfolio">Portfolio</a></li>
+          <li><a href="/about-me">About me</a></li>
+        </ul>
+      </nav>
     </header>
+
     <main>
       <section>
-        <h1>Hey mijn naam is Semih Demir</h1>
-        <h3>Welkom bij mijn portfolio website</h3>
-      </section>
-
+    <h1>Semih Demir</h1>
+    <h2>Frontend Developer</h2>
+</section>
 
       
     </main>

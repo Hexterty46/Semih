@@ -1,65 +1,72 @@
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
-  line-height: 1.5;
+}
+
+html {
+  color-scheme: light dark;
+
+  --primary: light-dark(oklch(0.65 0.15 264), oklch(0.9 0.17 100));
+
+  --bg-dark: light-dark(oklch(0.92 0 0), oklch(0.1 0 0));
+  --bg: light-dark(oklch(0.96 0 0), oklch(0.2 0 0));
+  --bg-light: light-dark(oklch(1 0 0), oklch(0.3 0 0));
+
+  --content: light-dark(oklch(0.15 0 0), oklch(0.96 0 0));
+  --content-muted: light-dark(oklch(0.4 0 0), oklch(0.76 0 0));
+
+  --bg-inverted-dark: light-dark(oklch(0.1 0 0), oklch(0.92 0 0));
+  --bg-inverted: light-dark(oklch(0.2 0 0), oklch(0.96 0 0));
+  --bg-inverted-light: light-dark(oklch(0.3 0 0), oklch(1 0 0));
+
+  --text-primary: light-dark(hsl(0 0% 5%), hsl(0 0% 95%));
+  --text-secondary: light-dark(hsl(0 0% 30%), hsl(0 0% 70%));
+  --text-inverse: light-dark(hsl(0 0% 95%), hsl(0 0% 5%));
+  --text-light: hsl(0 0% 95%);
+
+  --content-inverted: light-dark(oklch(0.96 0 0), oklch(0.15 0 0));
+  --content-inverted-muted: light-dark(oklch(0.76 0 0), oklch(0.4 0 0));
+
+  --font-xs: 0.75rem;
+  --font-s: 1rem;
+  --font-m: 1.25rem;
+  --font-l: 1.5rem;
+
+  --spacing-2xs: 0.25rem;
+  --spacing-xs: 0.5rem;
+  --spacing-s: 0.75rem;
+  --spacing-m: 1rem;
+  --spacing-l: 1.25rem;
+  --spacing-xl: 1.5rem;
+  --spacing-2xl: 2rem;
+  --spacing-3xl: 3.5rem;
+
+  --border: light-dark(oklch(0.6 0 0), oklch(0.4 0 0));
+  --border-muted: light-dark(oklch(0.7 0 0), oklch(0.3 0 0));
+}
+
+html {
   scroll-behavior: smooth;
-  list-style: none;
 }
 
 body {
-  color-scheme: light dark;
-  transition:
-    background-color 0.3s linear,
-    color 0.3s linear;
-
-  /* --------- font sizes --------- */
-  --paragraph: clamp(1.1rem, 2vw, 1.2rem);
-  --heading-small: clamp(1.2rem, 2vw, 1rem);
-  --heading-medium: clamp(1.5rem, 2vw, 1.8rem);
-  --heading-big: clamp(1.4rem, 2vw, 2rem);
-
-  /* --------- colors --------- */
-
-  /* main colors */
-  --light-background: light-dark(#f7f7f7, hsl(0, 0%, 12%));
-  --medium-background: light-dark(#e6e6e6, #d6d6d6);
-  --dark-background: light-dark(hsl(0, 0%, 12%), #f7f7f7);
-
-  --light-text: light-dark(#f7f7f7, #1a1a1a);
-  --dark-text: light-dark(#1a1a1a, #f7f7f7);
-  --body-background-green: #fe8b5038;
-
-  /* accent colors */
-  --accent-card: light-dark(#2c3e50, #43a7ff);
-  --accent-button: light-dark(#43a7ff, #2c3e50);
-  --accent-header: light-dark(#1a1a1a, #f7f7f7);
-
-  --primary: light-dark(#2c3e50, #43a7ff);
-  --secondary: #ff6f20;
-
-  /* --------- borders --------- */
-  --border-image: 1rem;
-  --border-popover: 1rem;
-  --border-card: 0.8rem;
-  --border-badge: 2rem;
-  --border-button: 1.5rem;
-  --border-round: 100%;
-
-  /* exclusions for light dark */
-  --always-black: hsl(0, 0%, 12%);
-  --always-light: #ffffff;
-
-  background-color: var(--light-background);
+  margin: 0 auto;
+  max-width: 64ch;
+  width: 100%;
+  background-color: var(--bg-dark);
+  color: var(--content-muted);
+  line-height: 1.5;
+  font-family: Arial, sans-serif;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-span {
-  font-size: var(--heading-medium);
-  color: var(--dark-text);
+svg {
+  width: 1.5rem;
+  height: 1.5rem;
+
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
