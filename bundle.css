@@ -1,13 +1,29 @@
 body {
   header {
-    padding: .5rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 0.5rem;
     img {
       border-radius: 10rem;
       width: 5rem;
       height: auto;
     }
 
-    nav {
+    .menu-button {
+      padding: 1rem;
+
+      .menu-icon {
+        color: white;
+      }
+    }
+
+    @media (prefers-color-scheme: light) {
+      .menu-icon {
+        color: black;
+      }
+    }
+
+    .menu {
       background-color: var(--bg);
       height: 100%;
       width: 100%;
@@ -37,6 +53,7 @@ body {
             text-decoration: none;
             font-weight: bold;
             padding: var(--spacing-m);
+            color: var(--text-primary);
 
             &:hover {
               /* HOVER KOMT NOG */
@@ -55,9 +72,9 @@ body {
   main {
     padding-inline: 1rem;
     section {
-        :where(h1,h2,h3,h4,h5,h6) {
-            color: var(--text-primary);
-        }
+      :where(h1, h2, h3, h4, h5, h6) {
+        color: var(--text-primary);
+      }
     }
   }
 }
