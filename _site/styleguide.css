@@ -44,6 +44,8 @@ html {
 
   --border: light-dark(oklch(0.6 0 0), oklch(0.4 0 0));
   --border-muted: light-dark(oklch(0.7 0 0), oklch(0.3 0 0));
+
+  --heading-medium: clamp(1.5rem, 2vw, 1.8rem);
 }
 
 html {
@@ -69,4 +71,8 @@ svg {
   stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
 }
