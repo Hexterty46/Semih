@@ -7,26 +7,26 @@
 html {
   color-scheme: light dark;
 
-  --primary: light-dark(oklch(0.65 0.15 264), oklch(0.9 0.17 100));
+  --primary: light-dark(hsl(221, 77%, 65%), hsl(52, 94%, 61%));
 
-  --bg-dark: light-dark(oklch(0.92 0 0), oklch(0.1 0 0));
-  --bg: light-dark(oklch(0.96 0 0), oklch(0.2 0 0));
-  --bg-light: light-dark(oklch(1 0 0), oklch(0.3 0 0));
+  --bg-dark: light-dark(hsl(0, 0%, 89%), oklch(0.1 0 0));
+  --bg: light-dark(hsl(0, 0%, 95%), hsl(0, 0%, 9%));
+  --bg-light: light-dark(hsl(0, 0%, 100%), hsl(0, 0%, 18%));
 
-  --content: light-dark(oklch(0.15 0 0), oklch(0.96 0 0));
-  --content-muted: light-dark(oklch(0.4 0 0), oklch(0.76 0 0));
+  --content: light-dark(hsl(0, 0%, 4%), hsl(0, 0%, 95%));
+  --content-muted: light-dark(hsl(0, 0%, 28%), hsl(0, 0%, 69%));
 
-  --bg-inverted-dark: light-dark(oklch(0.1 0 0), oklch(0.92 0 0));
-  --bg-inverted: light-dark(oklch(0.2 0 0), oklch(0.96 0 0));
-  --bg-inverted-light: light-dark(oklch(0.3 0 0), oklch(1 0 0));
+  --bg-inverted-dark: light-dark(hsl(0, 0%, 1%), hsl(0, 0%, 89%));
+  --bg-inverted: light-dark(hsl(0, 0%, 9%), hsl(0, 0%, 95%));
+  --bg-inverted-light: light-dark(hsl(0, 0%, 18%), hsl(0, 0%, 100%));
 
   --text-primary: light-dark(hsl(0 0% 5%), hsl(0 0% 95%));
   --text-secondary: light-dark(hsl(0 0% 30%), hsl(0 0% 70%));
   --text-inverse: light-dark(hsl(0 0% 95%), hsl(0 0% 5%));
   --text-light: hsl(0 0% 95%);
 
-  --content-inverted: light-dark(oklch(0.96 0 0), oklch(0.15 0 0));
-  --content-inverted-muted: light-dark(oklch(0.76 0 0), oklch(0.4 0 0));
+  --content-inverted: light-dark(hsl(0, 0%, 95%), hsl(0, 0%, 4%));
+  --content-inverted-muted: light-dark(hsl(0, 0%, 69%), hsl(0, 0%, 28%));
 
   --font-xs: 0.75rem;
   --font-s: 1rem;
@@ -42,8 +42,8 @@ html {
   --spacing-2xl: 2rem;
   --spacing-3xl: 3.5rem;
 
-  --border: light-dark(oklch(0.6 0 0), oklch(0.4 0 0));
-  --border-muted: light-dark(oklch(0.7 0 0), oklch(0.3 0 0));
+  --border: light-dark(hsl(0, 0%, 50%), hsl(0, 0%, 28%));
+  --border-muted: light-dark(hsl(0, 0%, 62%), hsl(0, 0%, 18%));
 
   --heading-medium: clamp(1.5rem, 2vw, 1.8rem);
 }
@@ -53,9 +53,6 @@ html {
 }
 
 body {
-  /* margin: 0 auto;
-  max-width: 64ch;
-  width: 100%; */
   background-color: var(--bg);
   color: var(--content-muted);
   line-height: 1.5;
